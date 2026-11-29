@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.49",
-  "apk": "silvergate-camtest-0.49.apk",
-  "sha256": "3300570d2fa3c292c309fd26cc6dfac6e3bcdc0e119ef9a082ebc9ea6042ba38",
-  "notes": "Developed live view no longer turned 90 degrees; outlines can be switched off."
+  "versionCode": 50,
+  "versionName": "0.50",
+  "apk": "silvergate-camtest-0.50.apk",
+  "sha256": "4d4503e56481697c268283465b0e1a1e847adb95ce3e2fb98a16dd299a5714ba",
+  "notes": "Developed live view: pushing the develop time spreads pure white, pulling spreads pure black."
 }
