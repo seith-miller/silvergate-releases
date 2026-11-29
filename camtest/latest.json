@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.47",
-  "apk": "silvergate-camtest-0.47.apk",
-  "sha256": "10cd6f24fee084b447d43afebcb15936ae1b86a2c6b8a1d4376383298aca3384",
-  "notes": "Frame rate is a camera setting in the gear, changeable between takes."
+  "versionCode": 48,
+  "versionName": "0.48",
+  "apk": "silvergate-camtest-0.48.apk",
+  "sha256": "2ca818af287861aa4cf8581be199b71b6e965368b7126b5b74b7cd241e0bc441",
+  "notes": "Live view can show the developed print, with pure white and pure black outlined."
 }
