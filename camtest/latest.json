@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.51",
-  "apk": "silvergate-camtest-0.51.apk",
-  "sha256": "37f21bc4bca38f4d756806357c7d43185799940f6d8a74e063cd7e08f60dfe32",
-  "notes": "Settings keep your changes however you close them."
+  "versionCode": 52,
+  "versionName": "0.52",
+  "apk": "silvergate-camtest-0.52.apk",
+  "sha256": "baa2d0e7313152624112e082278e06ddd9b3d1263465824f2b3f22f222549aca",
+  "notes": "Insert here when you long press a clip on the Edit page."
 }
