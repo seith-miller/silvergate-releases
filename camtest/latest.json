@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "0.54",
-  "apk": "silvergate-camtest-0.54.apk",
-  "sha256": "227c193c7919bbeadde29545d3a7a4e4ca49995a53b723b163b2bfb7bc3e30f7",
-  "notes": "Edit page: Import puts a developed roll in the bin without touching the film on the flatbed. Edit on a roll from the Rolls page does the same."
+  "versionCode": 55,
+  "versionName": "0.55",
+  "apk": "silvergate-camtest-0.55.apk",
+  "sha256": "844386c797714ef63b13d2bd04db966fe64622e97dd9d2760b3875b13a6dd770",
+  "notes": "Edit page: the clip on the flatbed stays in the bin, highlighted. Cuts change it; tapping another clip moves the highlight."
 }
