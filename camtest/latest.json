@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.50",
-  "apk": "silvergate-camtest-0.50.apk",
-  "sha256": "4d4503e56481697c268283465b0e1a1e847adb95ce3e2fb98a16dd299a5714ba",
-  "notes": "Developed live view: pushing the develop time spreads pure white, pulling spreads pure black."
+  "versionCode": 51,
+  "versionName": "0.51",
+  "apk": "silvergate-camtest-0.51.apk",
+  "sha256": "37f21bc4bca38f4d756806357c7d43185799940f6d8a74e063cd7e08f60dfe32",
+  "notes": "Settings keep your changes however you close them."
 }
