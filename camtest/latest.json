@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.53",
-  "apk": "silvergate-camtest-0.53.apk",
-  "sha256": "7accd6f39fcb99dfacd92f58b6b6b7ceffe226d7da042c3ee8f12ffde34c6a11",
-  "notes": "Edit page: one length of film on the flatbed, cut-off pieces in the bin. Cut head and Cut tail. Tap a bin clip to load it, long press to splice it in, rename or delete. New projects start with countdown leader."
+  "versionCode": 54,
+  "versionName": "0.54",
+  "apk": "silvergate-camtest-0.54.apk",
+  "sha256": "227c193c7919bbeadde29545d3a7a4e4ca49995a53b723b163b2bfb7bc3e30f7",
+  "notes": "Edit page: Import puts a developed roll in the bin without touching the film on the flatbed. Edit on a roll from the Rolls page does the same."
 }
